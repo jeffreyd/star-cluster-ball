@@ -1,0 +1,21 @@
+# Godot 4 generated files
+.godot/
+
+# Godot export
+*.translation
+export_presets.cfg
+
+# Mono/.NET
+.mono/
+data_*/
+mono_crash.*.json
+
+# Build exports
+build/
+*.apk
+*.aab
+*.ipa
+
+# OS files
+.DS_Store
+Thumbs.db
